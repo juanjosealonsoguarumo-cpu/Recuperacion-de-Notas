@@ -1,0 +1,22 @@
+body { font-family: sans-serif; background: #000000; display: flex; justify-content: center; padding: 20px; }
+.container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 100%; max-width: 500px; }
+
+#quote-container { text-align: center; margin-bottom: 20px; background: #eef2ff; padding: 15px; border-radius: 8px; }
+#quote-text { font-style: italic; font-size: 1.1rem; }
+
+.form-section { display: flex; gap: 10px; margin-bottom: 20px; }
+input { flex: 1; padding: 8px; }
+
+ul { list-style: none; padding: 0; }
+.note-item { 
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px; border-bottom: 1px solid #eee; transition: all 0.3s ease;
+}
+
+.important { background-color: #fff9c4; border-left: 5px solid #fbc02d; }
+
+.fade-out { opacity: 0; transform: translateX(20px); pointer-events: none; }
+
+.actions button { cursor: pointer; margin-left: 5px; border: none; padding: 5px 10px; border-radius: 4px; }
+.btn-del { background: #ffcdd2; color: #c62828; }
+.btn-star { background: #fff9c4; color: #f57f17; }
